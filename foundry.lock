@@ -1,0 +1,14 @@
+{
+  "lib/forge-std": {
+    "tag": {
+      "name": "v1.15.0",
+      "rev": "0844d7e1fc5e60d77b68e469bff60265f236c398"
+    }
+  },
+  "lib/openzeppelin-contracts": {
+    "tag": {
+      "name": "v4.7.3",
+      "rev": "ecd2ca2cd7cac116f7a37d0e474bbb3d7d5e1c4d"
+    }
+  }
+}
